@@ -1,0 +1,345 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [26.2389, 39.9575] },
+      "properties": {
+        "id": "troy",
+        "order": 1,
+        "name": "Troy",
+        "greekName": "Τροία",
+        "modernCandidate": "Hisarlık, Türkiye",
+        "eyebrow": "The homeward voyage begins",
+        "summary": "Twelve black ships leave the burned city and turn toward Ithaca.",
+        "story": "After ten years of war, Odysseus sails from Troy with twelve ships and the crews who survived the siege. The home they expect to reach in weeks will remain out of reach for another decade.",
+        "whyHere": "Hisarlık is the archaeological site most widely associated with ancient Troy. The voyage beyond it belongs to epic geography, where real coasts and imagined places overlap.",
+        "bookRef": "Odyssey 9.39–40",
+        "durationLabel": "Year 0 · Departure",
+        "confidence": "anchored",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [25.52, 40.876] },
+      "properties": {
+        "id": "ismaros",
+        "order": 2,
+        "name": "Ismaros",
+        "greekName": "Ἴσμαρος",
+        "modernCandidate": "Near Maroneia, Greece",
+        "eyebrow": "The raid of the Cicones",
+        "summary": "A quick victory turns into the first disastrous delay.",
+        "story": "Odysseus sacks the city of the Cicones, but his men refuse his order to leave. Reinforcements arrive at dawn. Six men from every ship are killed before the fleet escapes.",
+        "whyHere": "Homer places the Cicones in Thrace. Maroneia and the coastal zone beneath Mount Ismaros are the traditional historical setting, though the exact landing cannot be known.",
+        "bookRef": "Odyssey 9.39–61",
+        "durationLabel": "First landfall",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [23.195, 36.43] },
+      "properties": {
+        "id": "cape-malea",
+        "order": 3,
+        "name": "Cape Malea",
+        "greekName": "Μαλέας",
+        "modernCandidate": "Laconia, Greece",
+        "eyebrow": "The familiar world slips away",
+        "summary": "Storm winds drive the fleet past Cythera and off its course.",
+        "story": "As the fleet rounds the dangerous southern cape of the Peloponnese, a north wind and heavy sea seize the ships. From this threshold onward, the poem’s geography becomes increasingly uncertain and marvellous.",
+        "whyHere": "Cape Malea is a real and historically dangerous headland named by Homer. It is one of the route’s strongest geographic anchors.",
+        "bookRef": "Odyssey 9.67–81",
+        "durationLabel": "Storm begins",
+        "confidence": "anchored",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9:card=67"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [23.0, 36.225] },
+      "properties": {
+        "id": "cythera",
+        "order": 4,
+        "name": "Cythera",
+        "greekName": "Κύθηρα",
+        "modernCandidate": "Kythira, Greece",
+        "eyebrow": "Nine days before the wind",
+        "summary": "The ships are carried beyond the island and into open uncertainty.",
+        "story": "For nine days the wind bears Odysseus away across the fish-filled sea. Cythera marks the last named Greek island before the tale crosses into a landscape of temptation and monsters.",
+        "whyHere": "Homer explicitly says the fleet is driven past Cythera. The marker is a waypoint rather than a landing.",
+        "bookRef": "Odyssey 9.80–83",
+        "durationLabel": "Nine days adrift",
+        "confidence": "anchored",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9:card=82"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [10.85, 33.8] },
+      "properties": {
+        "id": "lotus-eaters",
+        "order": 5,
+        "name": "Land of the Lotus-Eaters",
+        "greekName": "Λωτοφάγοι",
+        "modernCandidate": "Djerba, Tunisia",
+        "eyebrow": "The temptation to forget",
+        "summary": "The lotus promises release from memory, duty, and home.",
+        "story": "On the tenth day the fleet reaches a gentle people who offer lotus as food. Those who taste it lose the wish to return. Odysseus drags them back to the ships and binds them beneath the benches.",
+        "whyHere": "Djerba is a long-standing Mediterranean candidate, popular since antiquity. Homer supplies no coordinates, so this identification remains speculative.",
+        "bookRef": "Odyssey 9.82–104",
+        "durationLabel": "Day 10",
+        "confidence": "speculative",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9:card=82"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [15.15869, 37.56321] },
+      "properties": {
+        "id": "cyclopes",
+        "order": 6,
+        "name": "Island of the Cyclopes",
+        "greekName": "Κύκλωπες",
+        "modernCandidate": "Aci Trezza, Sicily",
+        "eyebrow": "The eye of Polyphemus",
+        "summary": "Cleverness saves the crew, but pride calls down Poseidon’s anger.",
+        "story": "Trapped in Polyphemus’ cave, Odysseus names himself Nobody, blinds the Cyclops, and escapes beneath the sheep. Once at sea he reveals his true name. Polyphemus prays to Poseidon that Odysseus return late, alone, and in pain.",
+        "whyHere": "Eastern Sicily’s volcanic coast and offshore stacks suit later tradition, but the poem does not securely identify the Cyclopes’ land with Sicily.",
+        "bookRef": "Odyssey 9.105–566",
+        "durationLabel": "After the Lotus-Eaters",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 9",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [15.21493, 38.79225] },
+      "properties": {
+        "id": "aeolia",
+        "order": 7,
+        "name": "Aeolia",
+        "greekName": "Αἰολία",
+        "modernCandidate": "Lipari, Aeolian Islands",
+        "eyebrow": "The bag of winds",
+        "summary": "Ithaca comes into sight, then vanishes in a single foolish moment.",
+        "story": "Aeolus hosts the crew for a month and seals every hostile wind in a leather bag. After nine days’ sailing Ithaca is visible, but while Odysseus sleeps his men open the bag, believing it holds treasure. The storm hurls them back to Aeolia, where Aeolus refuses them.",
+        "whyHere": "The volcanic Aeolian Islands preserve the wind-god’s name and are the dominant traditional candidate. The identification is poetic, not archaeological.",
+        "bookRef": "Odyssey 10.1–79",
+        "durationLabel": "One month · then 9 days",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 10",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [9.159, 41.387] },
+      "properties": {
+        "id": "lamos",
+        "order": 8,
+        "name": "Lamos",
+        "greekName": "Λάμος",
+        "modernCandidate": "Bonifacio, Corsica",
+        "eyebrow": "The Laestrygonian harbour",
+        "summary": "Eleven ships enter a perfect harbour. Only one comes out.",
+        "story": "The giant Laestrygonians attack from the cliffs, spearing men like fish and crushing the moored ships with rocks. Odysseus, who alone kept his ship outside the harbour, cuts the cable and escapes.",
+        "whyHere": "Bonifacio’s narrow, cliff-bound harbour resembles Homer’s description, which makes it a vivid modern proposal rather than a certain location.",
+        "bookRef": "Odyssey 10.80–132",
+        "durationLabel": "Six days’ sailing",
+        "confidence": "speculative",
+        "sourceLabel": "Perseus · Odyssey Book 10",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [13.09, 41.237] },
+      "properties": {
+        "id": "aeaea",
+        "order": 9,
+        "name": "Aeaea",
+        "greekName": "Αἰαία",
+        "modernCandidate": "Monte Circeo, Italy",
+        "eyebrow": "Circe’s island",
+        "summary": "A goddess turns men into swine, then becomes guide and host.",
+        "story": "Circe transforms Odysseus’ scouts into pigs. Protected by the herb moly and Hermes’ advice, Odysseus forces her to restore them. The crew feasts in her halls for a year before she directs them toward the Underworld.",
+        "whyHere": "Monte Circeo has carried Circe’s name since antiquity and once appeared island-like from the sea. Aeaea itself remains a mythic place.",
+        "bookRef": "Odyssey 10.133–574",
+        "durationLabel": "One full year",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 10",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=10"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.075, 40.842] },
+      "properties": {
+        "id": "underworld",
+        "order": 10,
+        "name": "Land of the Cimmerians",
+        "greekName": "Κιμμέριοι",
+        "modernCandidate": "Lake Avernus, Cumae",
+        "eyebrow": "The road into the dead",
+        "summary": "Odysseus seeks the prophet who can tell him how to reach home.",
+        "story": "At the edge of Ocean, Odysseus performs rites for the dead. Tiresias warns him not to harm the cattle of the Sun. Odysseus also meets his mother, fallen comrades, queens, heroes, and the shades of punishment.",
+        "whyHere": "Cumae and Lake Avernus became a famous Italian entrance to the Underworld in later tradition. Homer’s Cimmerian shore is deliberately beyond ordinary geography.",
+        "bookRef": "Odyssey 11",
+        "durationLabel": "After Aeaea",
+        "confidence": "speculative",
+        "sourceLabel": "Perseus · Odyssey Book 11",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.43008, 40.5799] },
+      "properties": {
+        "id": "sirens",
+        "order": 11,
+        "name": "The Sirens",
+        "greekName": "Σειρῆνες",
+        "modernCandidate": "Li Galli, Italy",
+        "eyebrow": "The song no sailor survives",
+        "summary": "Odysseus hears forbidden knowledge while his crew rows on in silence.",
+        "story": "The crew seal their ears with wax. Odysseus, hungry to hear the Sirens, is bound upright to the mast and orders the men to tighten his ropes no matter how desperately he begs.",
+        "whyHere": "The small islands off the Amalfi coast were called the Sirenuse in antiquity. They are a traditional association, not a coordinate supplied by Homer.",
+        "bookRef": "Odyssey 12.39–54, 165–200",
+        "durationLabel": "At dawn",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 12",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [15.718, 38.253] },
+      "properties": {
+        "id": "scylla",
+        "order": 12,
+        "name": "Scylla",
+        "greekName": "Σκύλλα",
+        "modernCandidate": "Scilla, Calabria",
+        "eyebrow": "The monster on the cliff",
+        "summary": "Six heads seize six sailors as the ship threads the strait.",
+        "story": "Circe has warned Odysseus that no ship can fight Scylla. He arms himself anyway. The creature darts down from the rock and carries off six of his strongest men while they call his name.",
+        "whyHere": "The town of Scilla and the Strait of Messina preserve the classical association. The poem enlarges a dangerous coast into a supernatural passage.",
+        "bookRef": "Odyssey 12.73–126, 201–259",
+        "durationLabel": "The narrow passage",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 12",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [15.634, 38.258] },
+      "properties": {
+        "id": "charybdis",
+        "order": 13,
+        "name": "Charybdis",
+        "greekName": "Χάρυβδις",
+        "modernCandidate": "Strait of Messina",
+        "eyebrow": "The devouring whirlpool",
+        "summary": "The sea itself becomes a mouth, swallowing and returning the tide.",
+        "story": "Across from Scylla, Charybdis gulps down the sea three times a day. Odysseus keeps the ship nearer Scylla, choosing a known loss over total destruction. After the later shipwreck, he will face this whirlpool again alone.",
+        "whyHere": "Powerful currents and eddies in the Strait of Messina inspired the traditional identification, although they do not behave like Homer’s monster.",
+        "bookRef": "Odyssey 12.101–110, 234–259",
+        "durationLabel": "The same passage",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 12",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [15.13759, 36.8734] },
+      "properties": {
+        "id": "thrinacia",
+        "order": 14,
+        "name": "Thrinacia",
+        "greekName": "Θρινακία",
+        "modernCandidate": "Capo Passero, Sicily",
+        "eyebrow": "The cattle of the Sun",
+        "summary": "Hunger defeats the last warning, and Zeus destroys the final ship.",
+        "story": "Contrary winds trap the crew for a month. When their provisions fail, the men slaughter the Sun god’s sacred cattle while Odysseus sleeps. Zeus answers with a thunderbolt at sea. Odysseus alone survives.",
+        "whyHere": "Ancient readers often connected three-cornered Thrinacia with Sicily. Capo Passero is a modern route proposal, not a settled identification.",
+        "bookRef": "Odyssey 12.260–419",
+        "durationLabel": "One month stormbound",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 12",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-5.0315, 36.02416] },
+      "properties": {
+        "id": "ogygia",
+        "order": 15,
+        "name": "Ogygia",
+        "greekName": "Ὠγυγία",
+        "modernCandidate": "Perejil Island proposal",
+        "eyebrow": "Seven years with Calypso",
+        "summary": "The longest pause in the journey is both refuge and captivity.",
+        "story": "After nine days adrift, Odysseus reaches Calypso’s island on the tenth night. The nymph offers comfort and immortality, but he still longs for Ithaca. Only a command from Zeus finally secures his release seven years later.",
+        "whyHere": "Ogygia has been placed from Malta to the Atlantic. Perejil follows one modern western-route reconstruction; the location is among the map’s most speculative.",
+        "bookRef": "Odyssey 5; 7.244–266; 12.447–453",
+        "durationLabel": "Seven years",
+        "confidence": "speculative",
+        "sourceLabel": "Perseus · Odyssey Book 7",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=7:card=240"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [19.92, 39.62] },
+      "properties": {
+        "id": "scheria",
+        "order": 16,
+        "name": "Scheria",
+        "greekName": "Σχερία",
+        "modernCandidate": "Corfu, Greece",
+        "eyebrow": "The Phaeacians hear the tale",
+        "summary": "A final storm delivers Odysseus to the people who will carry him home.",
+        "story": "Odysseus sails for seventeen days and sees the Phaeacian land on the eighteenth. Poseidon wrecks his raft, but he reaches shore and meets Nausicaa. At the royal court he finally tells the adventures that form Books 9–12.",
+        "whyHere": "Corfu is the most familiar traditional Scheria because of its position and seafaring associations. Homer’s Phaeacians also inhabit a story-world at the edge of the real.",
+        "bookRef": "Odyssey 5–8",
+        "durationLabel": "Day 18 from Ogygia",
+        "confidence": "traditional",
+        "sourceLabel": "Perseus · Odyssey Book 5",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [20.6384, 38.44193] },
+      "properties": {
+        "id": "ithaca",
+        "order": 17,
+        "name": "Ithaca",
+        "greekName": "Ἰθάκη",
+        "modernCandidate": "Ithaki, Greece",
+        "eyebrow": "Home, hidden in plain sight",
+        "summary": "Odysseus wakes on his own shore and begins the last battle for his house.",
+        "story": "The Phaeacians carry the sleeping Odysseus across the night and set him on Ithaca with his gifts. Disguised as a beggar, he tests his household, strings his bow, kills the suitors, and is reunited with Penelope.",
+        "whyHere": "Modern Ithaki is the traditional island of Homeric Ithaca, though scholars continue to debate details of the poem’s local topography.",
+        "bookRef": "Odyssey 13–23",
+        "durationLabel": "The tenth year ends",
+        "confidence": "anchored",
+        "sourceLabel": "Perseus · Odyssey Book 13",
+        "sourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=13"
+      }
+    }
+  ]
+}
